@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Kehasse Ange Desirée</title>
+    
+    <style>
+        /* --- VARIABLES ET RESET --- */
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text: #f1f5f9;
+            --text-dim: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+            background: rgba(15, 23, 42, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* --- SECTION HERO --- */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 10%;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            color: var(--text-dim);
+            margin-bottom: 2rem;
+        }
+
+        /* --- BOUTONS --- */
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            padding: 0.8rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg);
+        }
+
+        .btn-secondary {
+            border: 2px solid var(--accent);
+            color: var(--accent);
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        /* --- SECTIONS --- */
+        .container {
+            padding: 5rem 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: var(--accent);
+            margin: 10px auto;
+        }
+
+        /* --- GRILLE DE COMPÉTENCES --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-card {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 15px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .skill-card h3 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .skill-card p {
+            font-size: 0.95rem;
+            color: var(--text-dim);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">KAD.dev</div>
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Kehasse Ange Desirée</h1>
+        <p>Étudiante en <strong>BTS SIO SISR</strong> à l'EFREI. Spécialisée en Administration Réseaux et Cybersécurité, avec une solide expérience en Développement Full-Stack.</p>
+        <div class="cta-buttons">
+            <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+            <a href="#" class="btn btn-secondary">Mon CV</a>
+        </div>
+    </header>
+
+    <section id="competences" class="container">
+        <h2 class="section-title">Domaines d'Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Architecture Réseaux</h3>
+                <p>Configuration de switchs, routeurs et gestion des services d'infrastructure (Active Directory, DHCP, DNS).</p>
+            </div>
+            <div class="skill-card">
+                <h3>Cybersécurité & Support</h3>
+                <p>Supervision avec Zabbix et GLPI. Analyse de vulnérabilités et tests de pénétration (Pentesting).</p>
+            </div>
+            <div class="skill-card">
+                <h3>Développement Web</h3>
+                <p>Conception d'applications dynamiques avec PHP, MySQL, JavaScript et intégration moderne HTML/CSS.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
